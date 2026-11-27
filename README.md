@@ -62,15 +62,6 @@ Recurrent Neural Networks (RNN)
      |
      v
 Attention Mechanisms
-     |
-     v
-Transformer Architecture
-     |
-     +----> Encoder-Decoder Transformers
-     |
-     +----> Vision Transformers (ViT)
-     |
-     +----> Large Language Models (LLMs)
 ```
 
 ---
